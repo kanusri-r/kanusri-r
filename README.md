@@ -1,16 +1,43 @@
-## Hi there 👋
+Hi, I'm Kanusri! 👋
 
-<!--
-**kanusri-r/kanusri-r** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Information Technology Graduate
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Chennai, Tamil Nadu, India
+
+About Me
+
+- I am an Information Technology graduate.
+- Interested in Software Development and Web Development.
+- Currently improving my programming and technical skills.
+- Passionate about learning new technologies.
+
+Technical Skills
+
+- Java (Basics)
+- HTML (Basics)
+- SQL (Basics)
+- Git & GitHub
+
+Areas of Interest
+
+- Web Development
+- Full Stack Development
+- Software Development
+
+Education
+
+B.Tech – Information Technology
+
+Connect With Me
+
+- LinkedIn: "My LinkedIn Profile" (www.linkedin.com/in/kanusri-ravichandran-880122281
+- GitHub: "My GitHub" (https://github.com/kanusri-r)
+
+---
+
+⭐ Thanks for visiting my profile!
+
+
+
